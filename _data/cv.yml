@@ -62,7 +62,7 @@ cv:
           - "*Sung-Yub Kim*"
           - Doohyuk Jang
           - Eunho Yang
-        journal: arXiv 2026
+        journal: ICLR 2027
       - title: "[LANTERN++: Enhancing Relaxed Speculative Decoding with Static Tree Drafting for Visual Auto-regressive Models](https://arxiv.org/pdf/2502.06352)"
         authors:
           - Sihwan Park
