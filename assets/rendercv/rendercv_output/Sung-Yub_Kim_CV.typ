@@ -6,7 +6,7 @@
   name: "Sung-Yub Kim",
   title: "Sung-Yub Kim - CV",
   footer: context { [#emph[Sung-Yub Kim -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in Nov 2026] ],
+  top-note: [ #emph[Last updated in Dec 2026] ],
   locale-catalog-language: "en",
   text-direction: ltr,
   page-size: "us-letter",
@@ -80,8 +80,8 @@
   entries-highlights-space-between-bullet-and-text: 0.3em,
   date: datetime(
     year: 2026,
-    month: 11,
-    day: 26,
+    month: 12,
+    day: 17,
   ),
 )
 
@@ -207,7 +207,7 @@
   main-column-second-row: [
     Sihwan Park, #emph[Sung-Yub Kim], Doohyuk Jang, Eunho Yang
 
-    (arXiv 2026)
+    (ICLR 2027)
 
   ],
 )
