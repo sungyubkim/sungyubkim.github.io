@@ -9,28 +9,6 @@ cv:
     - network: LinkedIn
       username: sung-yub-kim-0a82a1264
   sections:
-    Education:
-      - institution: KAIST
-        area: Graduate School of AI
-        degree: Ph.D.
-        start_date: 2019-02
-        end_date: 2024-02
-        highlights:
-          - "**Advisor:** Eunho Yang (Machine Learning & Intelligence Lab.)"
-          - "**Thesis:** Post-hoc analysis techniques and their utilization of pre-trained Neural Networks."
-      - institution: SNU
-        area: Industrial Engineering
-        degree: M.S.
-        start_date: 2017-03
-        end_date: 2019-02
-        highlights:
-          - "**Advisor:** Sung-Pil Hong (Management Science & Optimization Lab.)"
-          - "**Thesis:** Train rescheduling via power regret matching algorithm."
-      - institution: SNU
-        area: Industrial Engineering & Mathematical Science (Double Major)
-        degree: B.S.
-        start_date: 2013-03
-        end_date: 2017-02
     Experience:
       - company: NAVER Cloud
         position: Research Scientist
@@ -39,27 +17,49 @@ cv:
         location: Seongnam, Korea
         highlights:
           - Foundation Post-Training team @ HyperScale AI, responsible for RL training of LLMs (30B–300B).
-          - Improved the Sovereign AI alignment with LLM-as-a-Judge, mitigating reward hacking in Instruction-Following tasks.
-          - Reduced hallucination with Synthetic Data Generation.
+          - Improved Sovereign AI alignment with LLM-as-a-Judge, mitigating reward hacking in instruction-following tasks.
+          - Reduced hallucination with synthetic data generation.
           - Stabilized RLVR training of Mixture-of-Experts (MoE) models with batch-invariant kernels, achieving zero train-inference mismatch on fresh tokens.
-          - Mitigated repetitive generation with Mechanistic Interpretability analysis.
-          - Accelerated RL training by 20–30% each with MXFP8 & Speculative Decoding (DFlash 1-2) in rollouts, and RDMA-based communication optimization in Rollout Router Replay (R3).
+          - Mitigated repetitive generation through mechanistic interpretability analysis.
+          - Reduced RL step time via MXFP8 rollouts (−19%), DFlash speculative decoding (−22%), and RDMA-based transfer in Rollout Router Replay (R3) (−21%).
       - company: Samsung Electronics
         position: Staff Engineer
         start_date: 2024-02
         end_date: 2026-03
         location: Suwon, Korea
         highlights:
-          - Post-hoc training team @ Language Intelligence PJT., Core Algorithm Lab, AI Center.
-          - Improved the Instruction-Following capacity of LLM (≥ 70B) with DPO & Synthetic Data Generation.
-          - Improved the reasoning capacity of LLM (≥ 235B) with RLVR & Dataset Pruning.
-          - Achieved 49% on CVDP Spec2RTL benchmark via RL fine-tuning of GPT-Oss (120B), surpassing Claude 3.7 Sonnet (48%) and DeepSeek-R1 (44%).
-          - Optimized training (FSDPs, NeMo) & inference (vLLM, SGLang) frameworks for LLMs in HPC (≥ 256 GPUs).
+          - Post-Training team @ Language Intelligence Project, Core Algorithm Lab, AI Center.
+          - Improved instruction-following capability of LLMs (≥ 70B) with DPO and synthetic data generation.
+          - Improved reasoning capability of LLMs (≥ 235B) with RLVR and dataset pruning.
+          - Achieved 49% on the CVDP Spec2RTL benchmark via RL fine-tuning of gpt-oss (120B), surpassing Claude 3.7 Sonnet (48%) and DeepSeek-R1 (44%).
+          - Optimized LLM training (FSDP, NeMo) and inference (vLLM, SGLang) frameworks on 256+ GPU clusters.
+    Education:
+      - institution: KAIST
+        area: Artificial Intelligence
+        degree: Ph.D.
+        start_date: 2019-02
+        end_date: 2024-02
+        highlights:
+          - "**Advisor:** Eunho Yang (Machine Learning & Intelligence Lab.)"
+          - "**Thesis:** Post-hoc analysis techniques and their utilization of pre-trained Neural Networks"
+      - institution: Seoul National University
+        area: Industrial Engineering
+        degree: M.S.
+        start_date: 2017-03
+        end_date: 2019-02
+        highlights:
+          - "**Advisor:** Sung-Pil Hong (Management Science & Optimization Lab.)"
+          - "**Thesis:** Train rescheduling via power regret matching algorithm"
+      - institution: Seoul National University
+        area: Industrial Engineering & Mathematical Science
+        degree: B.S.
+        start_date: 2013-03
+        end_date: 2017-02
     Publications:
       - title: "[KV4-RL: Unlocking Faster Asynchronous Rollouts for RLVR with INT4 KV Cache Quantization](https://arxiv.org/pdf/2610.14448)"
         authors:
           - Sihwan Park
-          - "*Sung-Yub Kim*"
+          - "**Sung-Yub Kim**"
           - Doohyuk Jang
           - Eunho Yang
         journal: ICLR 2027
@@ -67,7 +67,7 @@ cv:
         authors:
           - Sihwan Park
           - Doohyuk Jang
-          - "*Sung-Yub Kim*"
+          - "**Sung-Yub Kim**"
           - Souvik Kundu
           - Eunho Yang
         journal: ICLR 2025 Workshop on SCOPE, Oral
@@ -79,49 +79,51 @@ cv:
           - Yeonsung Jung
           - Jihun Yun
           - Souvik Kundu
-          - "*Sung-Yub Kim*"
+          - "**Sung-Yub Kim**"
           - Eunho Yang
         journal: ICLR 2025
+        note: Co-corresponding author
       - title: "[A Simple Remedy for Dataset Bias via Self-Influence: A Mislabeled Sample Perspective](https://openreview.net/pdf?id=ZVrrPNqHFw)"
         authors:
           - Yeonsung Jung
           - Jaeyun Song
           - June Yong Yang
           - Jin-Hwa Kim
-          - "*Sung-Yub Kim*"
+          - "**Sung-Yub Kim**"
           - Eunho Yang
         journal: NeurIPS 2024
       - title: "[TTD: Text-Tag Self-Distillation Enhancing Image-Text Alignment in CLIP to Alleviate Single Tag Bias](https://arxiv.org/pdf/2404.00384)"
         authors:
           - Sanghyun Jo
           - Soohyun Ryu
-          - "*Sung-Yub Kim*"
+          - "**Sung-Yub Kim**"
           - Eunho Yang
           - Kyungsu Kim
         journal: ECCV 2024
       - title: "[GEX: A flexible method for approximating influence via Geometric Ensemble](https://openreview.net/pdf?id=tz4ECtAu8e)"
         authors:
-          - "*Sung-Yub Kim*"
+          - "**Sung-Yub Kim**"
           - Kyungsu Kim
           - Eunho Yang
         journal: NeurIPS 2023
       - title: "[RGE: A Repulsive Graph Rectification for Node Classification via Influence](https://openreview.net/pdf?id=OcKwZhPwHA)"
         authors:
           - Jaeyun Song
-          - "*Sung-Yub Kim*"
+          - "**Sung-Yub Kim**"
           - Eunho Yang
         journal: ICML 2023
+        note: Co-first author
       - title: "[Scale-invariant Bayesian Neural Networks with Connectivity Tangent Kernel](https://openreview.net/pdf?id=VZ5EaTI6dqa)"
         authors:
-          - "*Sung-Yub Kim*"
+          - "**Sung-Yub Kim**"
           - Sihwan Park
           - Kyungsu Kim
           - Eunho Yang
-        journal: ICLR 2023, Spotlighted
+        journal: ICLR 2023, Spotlight
       - title: Generalized Tsallis Entropy Reinforcement Learning and Its Application to Soft Mobile Robots
         authors:
           - Kyungjae Lee
-          - "*Sung-Yub Kim*"
+          - "**Sung-Yub Kim**"
           - Sungbin Lim
           - Sungjoon Choi
           - Mineui Hong
@@ -130,7 +132,7 @@ cv:
           - Songhwai Oh
         journal: RSS 2020
     Projects:
-      - name: A machine learning and statistical inference framework for explainable artificial intelligence
+      - name: A Machine Learning and Statistical Inference Framework for Explainable Artificial Intelligence
         start_date: 2022-01
         end_date: 2024-12
         highlights:
@@ -144,18 +146,24 @@ cv:
           - "Topic: Continual Learning, Meta Learning"
     Technical Skills:
       - label: Coding
-        details: Python, R, LaTeX
+        details: Python, Triton, LaTeX
       - label: ML Frameworks
-        details: PyTorch, Megatron-LM, verl, vLLM, SGLang
+        details: PyTorch, Megatron-LM, NeMo, verl, vLLM, SGLang
       - label: Distributed Computing
         details: |-
-          NVIDIA Certificates:
+          FSDP, Ray, Kubernetes, Nsight Systems. NVIDIA Certificates:
 
           - [Model Parallelism: Building and Deploying Large Neural Networks](https://learn.nvidia.com/certificates?id=Q6pX3qa4SrCjQoKUA5-IZw)
           - [Fundamentals of Accelerated Computing with CUDA Python](https://learn.nvidia.com/certificates?id=_RZWRDEkTwGSXko2GyhCig)
       - label: Research Areas
-        details: Bayesian Neural Networks, Influence Functions, Continual Learning, Meta Learning
+        details: LLM Post-Training (RLVR, Alignment), Efficient RL Systems (Quantization, Speculative Decoding), Mechanistic Interpretability, Bayesian Neural Networks, Influence Functions
       - label: Languages
-        details: Korean, English
+        details: Korean (native), English (professional)
 design:
   theme: engineeringresumes
+  typography:
+    alignment: left
+  templates:
+    publication_entry:
+      main_column: "**TITLE**\nAUTHORS"
+      date_and_location_column: "JOURNAL\n*NOTE*"
