@@ -25,7 +25,7 @@
   colors-footer: rgb(128, 128, 128),
   colors-top-note: rgb(128, 128, 128),
   typography-line-spacing: 0.6em,
-  typography-alignment: "justified",
+  typography-alignment: "left",
   typography-date-and-location-column-alignment: right,
   typography-font-family-body: "XCharter",
   typography-font-family-name: "XCharter",
@@ -81,7 +81,7 @@
   date: datetime(
     year: 2026,
     month: 12,
-    day: 17,
+    day: 21,
   ),
 )
 
@@ -95,55 +95,6 @@
   [#link("https://linkedin.com/in/sung-yub-kim-0a82a1264", icon: false, if-underline: false, if-color: false)[linkedin.com\/in\/sung-yub-kim-0a82a1264]],
 )
 
-
-== Education
-
-#education-entry(
-  [
-    #strong[KAIST], Ph.D. in Graduate School of AI
-
-  ],
-  [
-    Feb 2019 – Feb 2024
-
-  ],
-  main-column-second-row: [
-    - #strong[Advisor:] Eunho Yang (Machine Learning & Intelligence Lab.)
-
-    - #strong[Thesis:] Post-hoc analysis techniques and their utilization of pre-trained Neural Networks.
-
-  ],
-)
-
-#education-entry(
-  [
-    #strong[SNU], M.S. in Industrial Engineering
-
-  ],
-  [
-    Mar 2017 – Feb 2019
-
-  ],
-  main-column-second-row: [
-    - #strong[Advisor:] Sung-Pil Hong (Management Science & Optimization Lab.)
-
-    - #strong[Thesis:] Train rescheduling via power regret matching algorithm.
-
-  ],
-)
-
-#education-entry(
-  [
-    #strong[SNU], B.S. in Industrial Engineering & Mathematical Science (Double Major)
-
-  ],
-  [
-    Mar 2013 – Feb 2017
-
-  ],
-  main-column-second-row: [
-  ],
-)
 
 == Experience
 
@@ -159,15 +110,15 @@
   main-column-second-row: [
     - Foundation Post-Training team \@ HyperScale AI, responsible for RL training of LLMs (30B–300B).
 
-    - Improved the Sovereign AI alignment with LLM-as-a-Judge, mitigating reward hacking in Instruction-Following tasks.
+    - Improved Sovereign AI alignment with LLM-as-a-Judge, mitigating reward hacking in instruction-following tasks.
 
-    - Reduced hallucination with Synthetic Data Generation.
+    - Reduced hallucination with synthetic data generation.
 
     - Stabilized RLVR training of Mixture-of-Experts (MoE) models with batch-invariant kernels, achieving zero train-inference mismatch on fresh tokens.
 
-    - Mitigated repetitive generation with Mechanistic Interpretability analysis.
+    - Mitigated repetitive generation through mechanistic interpretability analysis.
 
-    - Accelerated RL training by 20–30\% each with MXFP8 & Speculative Decoding (DFlash 1-2) in rollouts, and RDMA-based communication optimization in Rollout Router Replay (R3).
+    - Reduced RL step time via MXFP8 rollouts (−19\%), DFlash speculative decoding (−22\%), and RDMA-based transfer in Rollout Router Replay (R3) (−21\%).
 
   ],
 )
@@ -182,152 +133,205 @@
 
   ],
   main-column-second-row: [
-    - Post-hoc training team \@ Language Intelligence PJT., Core Algorithm Lab, AI Center.
+    - Post-Training team \@ Language Intelligence Project, Core Algorithm Lab, AI Center.
 
-    - Improved the Instruction-Following capacity of LLM (≥ 70B) with DPO & Synthetic Data Generation.
+    - Improved instruction-following capability of LLMs (≥ 70B) with DPO and synthetic data generation.
 
-    - Improved the reasoning capacity of LLM (≥ 235B) with RLVR & Dataset Pruning.
+    - Improved reasoning capability of LLMs (≥ 235B) with RLVR and dataset pruning.
 
-    - Achieved 49\% on CVDP Spec2RTL benchmark via RL fine-tuning of GPT-Oss (120B), surpassing Claude 3.7 Sonnet (48\%) and DeepSeek-R1 (44\%).
+    - Achieved 49\% on the CVDP Spec2RTL benchmark via RL fine-tuning of gpt-oss (120B), surpassing Claude 3.7 Sonnet (48\%) and DeepSeek-R1 (44\%).
 
-    - Optimized training (FSDPs, NeMo) & inference (vLLM, SGLang) frameworks for LLMs in HPC (≥ 256 GPUs).
+    - Optimized LLM training (FSDP, NeMo) and inference (vLLM, SGLang) frameworks on 256+ GPU clusters.
 
+  ],
+)
+
+== Education
+
+#education-entry(
+  [
+    #strong[KAIST], Ph.D. in Artificial Intelligence
+
+  ],
+  [
+    Feb 2019 – Feb 2024
+
+  ],
+  main-column-second-row: [
+    - #strong[Advisor:] Eunho Yang (Machine Learning & Intelligence Lab.)
+
+    - #strong[Thesis:] Post-hoc analysis techniques and their utilization of pre-trained Neural Networks
+
+  ],
+)
+
+#education-entry(
+  [
+    #strong[Seoul National University], M.S. in Industrial Engineering
+
+  ],
+  [
+    Mar 2017 – Feb 2019
+
+  ],
+  main-column-second-row: [
+    - #strong[Advisor:] Sung-Pil Hong (Management Science & Optimization Lab.)
+
+    - #strong[Thesis:] Train rescheduling via power regret matching algorithm
+
+  ],
+)
+
+#education-entry(
+  [
+    #strong[Seoul National University], B.S. in Industrial Engineering & Mathematical Science
+
+  ],
+  [
+    Mar 2013 – Feb 2017
+
+  ],
+  main-column-second-row: [
   ],
 )
 
 == Publications
 
-  #regular-entry(
+#regular-entry(
   [
     #strong[#link("https://arxiv.org/pdf/2610.14448")[KV4-RL: Unlocking Faster Asynchronous Rollouts for RLVR with INT4 KV Cache Quantization]]
 
   ],
   [
+    ICLR 2027
+
   ],
   main-column-second-row: [
-    Sihwan Park, #emph[Sung-Yub Kim], Doohyuk Jang, Eunho Yang
-
-    (ICLR 2027)
+    Sihwan Park, #strong[Sung-Yub Kim], Doohyuk Jang, Eunho Yang
 
   ],
 )
 
-  #regular-entry(
+#regular-entry(
   [
     #strong[#link("https://arxiv.org/pdf/2502.06352")[LANTERN++: Enhancing Relaxed Speculative Decoding with Static Tree Drafting for Visual Auto-regressive Models]]
 
   ],
   [
+    ICLR 2025 Workshop on SCOPE, Oral
+
   ],
   main-column-second-row: [
-    Sihwan Park, Doohyuk Jang, #emph[Sung-Yub Kim], Souvik Kundu, Eunho Yang
-
-    (ICLR 2025 Workshop on SCOPE, Oral)
+    Sihwan Park, Doohyuk Jang, #strong[Sung-Yub Kim], Souvik Kundu, Eunho Yang
 
   ],
 )
 
-  #regular-entry(
+#regular-entry(
   [
     #strong[#link("https://openreview.net/pdf?id=98d7DLMGdt")[LANTERN: Accelerating Visual Autoregressive Models with Relaxed Speculative Decoding]]
 
+    Doohyuk Jang, Sihwan Park, June Yong Yang, Yeonsung Jung, Jihun Yun, Souvik Kundu, #strong[Sung-Yub Kim], Eunho Yang
+
   ],
   [
+    ICLR 2025
+
+    #emph[Co-corresponding author]
+
   ],
   main-column-second-row: [
-    Doohyuk Jang, Sihwan Park, June Yong Yang, Yeonsung Jung, Jihun Yun, Souvik Kundu, #emph[Sung-Yub Kim], Eunho Yang
-
-    (ICLR 2025)
-
   ],
 )
 
-  #regular-entry(
+#regular-entry(
   [
     #strong[#link("https://openreview.net/pdf?id=ZVrrPNqHFw")[A Simple Remedy for Dataset Bias via Self-Influence: A Mislabeled Sample Perspective]]
 
   ],
   [
+    NeurIPS 2024
+
   ],
   main-column-second-row: [
-    Yeonsung Jung, Jaeyun Song, June Yong Yang, Jin-Hwa Kim, #emph[Sung-Yub Kim], Eunho Yang
-
-    (NeurIPS 2024)
+    Yeonsung Jung, Jaeyun Song, June Yong Yang, Jin-Hwa Kim, #strong[Sung-Yub Kim], Eunho Yang
 
   ],
 )
 
-  #regular-entry(
+#regular-entry(
   [
     #strong[#link("https://arxiv.org/pdf/2404.00384")[TTD: Text-Tag Self-Distillation Enhancing Image-Text Alignment in CLIP to Alleviate Single Tag Bias]]
 
   ],
   [
+    ECCV 2024
+
   ],
   main-column-second-row: [
-    Sanghyun Jo, Soohyun Ryu, #emph[Sung-Yub Kim], Eunho Yang, Kyungsu Kim
-
-    (ECCV 2024)
+    Sanghyun Jo, Soohyun Ryu, #strong[Sung-Yub Kim], Eunho Yang, Kyungsu Kim
 
   ],
 )
 
-  #regular-entry(
+#regular-entry(
   [
     #strong[#link("https://openreview.net/pdf?id=tz4ECtAu8e")[GEX: A flexible method for approximating influence via Geometric Ensemble]]
 
   ],
   [
+    NeurIPS 2023
+
   ],
   main-column-second-row: [
-    #emph[Sung-Yub Kim], Kyungsu Kim, Eunho Yang
-
-    (NeurIPS 2023)
+    #strong[Sung-Yub Kim], Kyungsu Kim, Eunho Yang
 
   ],
 )
 
-  #regular-entry(
+#regular-entry(
   [
     #strong[#link("https://openreview.net/pdf?id=OcKwZhPwHA")[RGE: A Repulsive Graph Rectification for Node Classification via Influence]]
 
+    Jaeyun Song, #strong[Sung-Yub Kim], Eunho Yang
+
   ],
   [
+    ICML 2023
+
+    #emph[Co-first author]
+
   ],
   main-column-second-row: [
-    Jaeyun Song, #emph[Sung-Yub Kim], Eunho Yang
-
-    (ICML 2023)
-
   ],
 )
 
-  #regular-entry(
+#regular-entry(
   [
     #strong[#link("https://openreview.net/pdf?id=VZ5EaTI6dqa")[Scale-invariant Bayesian Neural Networks with Connectivity Tangent Kernel]]
 
   ],
   [
+    ICLR 2023, Spotlight
+
   ],
   main-column-second-row: [
-    #emph[Sung-Yub Kim], Sihwan Park, Kyungsu Kim, Eunho Yang
-
-    (ICLR 2023, Spotlighted)
+    #strong[Sung-Yub Kim], Sihwan Park, Kyungsu Kim, Eunho Yang
 
   ],
 )
 
-  #regular-entry(
+#regular-entry(
   [
     #strong[Generalized Tsallis Entropy Reinforcement Learning and Its Application to Soft Mobile Robots]
 
   ],
   [
+    RSS 2020
+
   ],
   main-column-second-row: [
-    Kyungjae Lee, #emph[Sung-Yub Kim], Sungbin Lim, Sungjoon Choi, Mineui Hong, Jae In Kim, Yong-Lae Park, Songhwai Oh
-
-    (RSS 2020)
+    Kyungjae Lee, #strong[Sung-Yub Kim], Sungbin Lim, Sungjoon Choi, Mineui Hong, Jae In Kim, Yong-Lae Park, Songhwai Oh
 
   ],
 )
@@ -336,7 +340,7 @@
 
 #regular-entry(
   [
-    #strong[A machine learning and statistical inference framework for explainable artificial intelligence]
+    #strong[A Machine Learning and Statistical Inference Framework for Explainable Artificial Intelligence]
 
   ],
   [
@@ -370,15 +374,15 @@
 
 == Technical Skills
 
-#strong[Coding:] Python, R, LaTeX
+#strong[Coding:] Python, Triton, LaTeX
 
-#strong[ML Frameworks:] PyTorch, Megatron-LM, verl, vLLM, SGLang
+#strong[ML Frameworks:] PyTorch, Megatron-LM, NeMo, verl, vLLM, SGLang
 
-#strong[Distributed Computing:] NVIDIA Certificates:
+#strong[Distributed Computing:] FSDP, Ray, Kubernetes, Nsight Systems. NVIDIA Certificates:
 
 - #link("https://learn.nvidia.com/certificates?id=Q6pX3qa4SrCjQoKUA5-IZw")[Model Parallelism: Building and Deploying Large Neural Networks]
 - #link("https://learn.nvidia.com/certificates?id=_RZWRDEkTwGSXko2GyhCig")[Fundamentals of Accelerated Computing with CUDA Python]
 
-#strong[Research Areas:] Bayesian Neural Networks, Influence Functions, Continual Learning, Meta Learning
+#strong[Research Areas:] LLM Post-Training (RLVR, Alignment), Efficient RL Systems (Quantization, Speculative Decoding), Mechanistic Interpretability, Bayesian Neural Networks, Influence Functions
 
-#strong[Languages:] Korean, English
+#strong[Languages:] Korean (native), English (professional)
